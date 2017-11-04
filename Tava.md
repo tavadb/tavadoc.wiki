@@ -1,29 +1,28 @@
 # Contenido
 - [Tava](#tava)  
-  * [Descripcion](#descripcion)  
-  * [Pantalla de Inicio](#pantalla)  
+  * [Descripción](#descripción)  
+  * [Pantalla de Inicio](#pantalla-de-inicio)  
 - [Proyecto](#proyecto)  
-  * [Creacion de un Proyecto](#creation-project)
-  * [Cerrar un Proyecto](#close-project)  
-  * [Abrir un Proyecto](#open-project)  
-  * [Eliminar un Proyecto](#delete-project)  
-  * [Ocultar un Proyecto](#hide-project)  
-  * [Desocultar un Proyecto](#unhide-project)  
-- [Archivos Resultados](#files)  
-  * [Agregar un archivo de resultado](#add-file)  
-- [Vista](#view)  
-  * [Creación de nueva Vista](#create-view)  
-  * [Trabajando con una Vista](#working-view)  
-  * [Configuración de una gráfica](#config-view)  
-  * [Visualización de una Gráfica](#view-graphic)  
-  ** [Fuente de Datos: Iteraciones](#data-iter)  
-  ** [Fuente de Datos: Clusters](#data-cluster)  
-  *** [Reordenación de Ejes](#sort-axes)  
-  *** [Resaltado de una observación](#high-obs)  
-
+  * [Creación de un Proyecto](#creación-de-un-proyecto)
+  * [Cerrar un Proyecto](#cerrar-un-proyecto)  
+  * [Abrir un Proyecto](#abrir-un-proyecto)  
+  * [Eliminar un Proyecto](#eliminar-un-proyecto)  
+  * [Ocultar un Proyecto](#ocultar-un-proyecto)  
+  * [Desocultar un Proyecto](#desocultar-un-proyecto)  
+- [Archivos Resultados](#archivos-resultados)  
+  * [Agregar un archivo de resultado](#agregar-un-archivo-de-resultado)  
+- [Vista](#vista)  
+  * [Creación de nueva Vista](#creación-de-nueva-vista)  
+  * [Trabajando con una Vista](#trabajando-con-una-vista)  
+  * [Configuración de una gráfica](#configuración-de-una-gráfica)  
+  * [Visualización de una Gráfica](#visualización-de-una-gráfica)  
+  * * [Fuente de Datos: Iteraciones](#fuente-de-datos-iteraciones)  
+  * * [Fuente de Datos: Clusters](#fuente-de-datos-clusters)  
+  * * *  [Reordenación de Ejes](#reordenación-de-ejes)  
+  * * *  [Resaltado de una observación](#resaltado-de-una-observación)  
 
 # Tava
-## Descripcion
+## Descripción
 Tava es una herramienta Open Source que provee análisis visual para resultados de
 Problemas de Optimización MultiObjetivos (MOPs) mediante la utilización de gráficos
 y algoritmos de clusterización.
@@ -39,7 +38,7 @@ La ventana se encuentra constituida de la siguiente manera:
 * Panel Derecho o Área de trabajo: es el más importante ya que constituye el espacio de trabajo en la cual serán desplegadas las distintas vistas creadas para realizar los análisis correspondientes a través de las opciones ofrecidas en la vista.
 
 # Proyecto
-## Creacion de un Proyecto
+## Creación de un Proyecto
 Para crear un proyecto hacemos clic en el siguiente icono:  
 
 <img src="https://github.com/tavadb/tavadoc/blob/master/img/image28.png" style="width: 524.00px; height: 135.50px;" align="middle">    
@@ -225,7 +224,7 @@ Encontramos opciones similares para el modo de visualización por Resúmenes:
 
 También es posible desplegar informaciones de ambos modos de visualización favoreciendo a un análisis más variado.
 
-<img src="https://github.com/tavadb/tavadoc/blob/master/img/image2.png" style="width: 402.00px; height: 589.00px;" align="middle">
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image22.png" style="width: 402.00px; height: 589.00px;" align="middle">
 
 Seleccionando algunos clusters para ser visualizados obtenemos la siguiente figura:
 
@@ -253,7 +252,7 @@ Podemos visualizar lo mismo tanto como para las gráficas de radar Chart y Radvi
 
 <img src="https://github.com/tavadb/tavadoc/blob/master/img/image35.png" style="width: 601.70px; height: 381.33px;" align="middle">
 
-## Reordenación de Ejes.
+## Reordenación de Ejes
 
 En la barra de herramientas contamos con la opción de reordenamiento y filtrado de ejes, como muestra la siguiente figura:
 
@@ -267,7 +266,7 @@ El reordenamiento aplicado quedaría de la siguiente manera:
 
 <img src="https://github.com/tavadb/tavadoc/blob/master/img/image4.png" style="width: 601.70px; height: 418.67px;" align="middle">
 
-# Resaltado de una observación.
+## Resaltado de una observación.
 
 En la barra de herramientas contamos con la opción de Explorar una solución la cual nos permite resaltar una observación de entre el conjunto de datos, además de brindar más información acerca de su magnitud particular.
 
