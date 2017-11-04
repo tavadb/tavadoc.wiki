@@ -28,13 +28,145 @@ Tava es una herramienta Open Source que provee análisis visual para resultados 
 Problemas de Optimización MultiObjetivos (MOPs) mediante la utilización de gráficos
 y algoritmos de clusterización.
 
-
-
 ## Pantalla de Inicio
 Al iniciar la aplicación y luego del diálogo de carga del proyecto se nos presenta la
 ventana de inicio de la aplicación:
 
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image46.png" width="601.70px" heigth="425.33px" align="middle">
+
+La ventana se encuentra constituida de la siguiente manera:
+* Panel Izquierdo o Explorador de Proyectos: aquí tendremos el árbol jerárquico de proyectos el cual albergará los distintos proyectos con sus respectivos ítems que vayamos creando a medida.
+* Panel Derecho o Área de trabajo: es el más importante ya que constituye el espacio de trabajo en la cual serán desplegadas las distintas vistas creadas para realizar los análisis correspondientes a través de las opciones ofrecidas en la vista.
+
 # Proyecto
 ## Creacion de un Proyecto
 Para crear un proyecto hacemos clic en el siguiente icono:  
-A continuación aparecerá la siguiente ventana:
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image28.png" style="width: 524.00px; height: 135.50px;" align="middle">    
+
+A continuación aparecerá la siguiente ventana:  
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image39.png" style="width: 602.00px; height: 493.50px;" align="middle">  
+
+En la misma especificamos el nombre para nuestro Proyecto, por ejemplo “Proyecto_1”, además ya podemos especificar los archivos de resultados para nuestro proyecto en base al formato en el que esté especificado, pero esta parte es opcional, por el momento solo creamos el proyecto sin el archivo haciendo clic en el botón crear.  
+
+Quedando el proyecto creado de la siguiente manera:  
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image6.png" style="width: 601.70px; height: 425.33px" align="middle">  
+
+Un proyecto se compone de las siguientes carpetas:
+* Archivos: este ítem albergará los distintos archivos resultados que vayamos asociando al proyecto.
+* Vistas: esta carpeta contendrá las vistas en las cuales podremos realizar el análisis visual para el o los archivos resultados sobre los cuales queramos explorar.  
+
+## Cerrar un Proyecto
+Si queremos cerrar el proyecto hacemos clic en el siguiente icono:  
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image32.png" style="width: 523.00px; height: 167.00px;" align="middle">  
+
+Quedando  el proyecto cerrado de la siguiente manera:  
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image20.png" style="width: 384.00px; height: 132.00px" align="middle">  
+
+## Abrir un Proyecto
+Para abrir un proyecto seleccionamos el que deseamos abrir y hacemos clic en el siguiente icono:  
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image9.png" style="width: 473.00px; height: 137.00px;" align="middle">  
+
+Quedando el proyecto restablecido nuevamente.  
+
+## Eliminar un Proyecto  
+Para eliminar un proyecto hacemos clic en el siguiente icono:  
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image42.png" style="width: 418.00px; height: 169.00px;" align="middle">  
+
+Para estar seguros de la acción aparecerá la siguiente ventana de confirmación:  
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image14.png" style="width: 395.00px; height: 154.00px;" align="middle">  
+
+Confirmando se procederá a eliminar el proyecto.  
+
+## Ocultar un Proyecto
+En caso que queramos ocultar un proyecto debido a la gran cantidad de los mismos sin que sean eliminados podemos hacerlo realizando clic en el siguiente icono:
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image48.png" style="457.00px; height: 170.00px;" align="middle">  
+
+Aparecerá una ventana para la confirmación de acción:  
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image34.png" style="388.00px; height: 154.00px;" align="middle">  
+
+Confirmando, el proyecto desaparecerá del árbol de proyectos.  
+
+## Desocultar un Proyecto
+Para desocultar un proyecto hacemos clic en el siguiente icono:  
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image34.png" style="388.00px; height: 154.00px;" align="middle">  
+
+A continuación aparecerá la siguiente ventana:  
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image24.png" style="600.00px; height: 550.00px;" align="middle">  
+
+Desde la tabla escogemos el o los proyectos los cuales queremos desocultar, una vez seleccionados hacemos clic en el botón Restaurar.
+Seguidamente el proyecto aparecerá de vuelta en el árbol de proyectos.
+
+# Archivos Resultados
+
+Los archivos de resultado representan la fuente de dato sobre la cual se querrá realizar los análisis.
+Contienen los datos definidos en un formato específico, usualmente separados por un delimitador particular (“,” , “ ”,  “|”, etc). O el formato proveído por la implementación denominado Von Tava, el cual será descrito en secciones posteriores.
+
+## Agregar un archivo de resultado.
+
+Podemos agregar un archivo de resultado por medio de dos maneras:
+ * La primera, en el momento de creación de un proyecto ya podemos agregar uno o varios archivos pulsando el botón de Buscar.
+ * La segunda, al hacer clic derecho sobre un proyecto seleccionado nos aparecerá una ventana similar a la de creación de un proyecto, pero habilitando solamente la opción de agregación.
+A continuación nos aparecerá la ventana del explorador de archivos para seleccionar los archivos resultados a ser agregados.
+Una vez seleccionados debemos apreciarlos de la siguiente manera:  
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image44.png" style="601.70px; height: 246.67px;" align="middle">  
+
+Hacemos clic en el botón Aceptar y los datos irán siendo persistidos en la base como lo indica la siguiente figura:
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image36.png" style="279.00px; height: 165.00px;" align="middle">
+
+# Vista
+
+Una vista es la unidad principal de trabajo, la cual involucra a los archivos de resultados a ser analizados bajo diferentes opciones ofrecidas en el espacio de trabajo.
+## Creación de nueva Vista
+
+Para crear una nueva vista debemos hacer clic en la carpeta de Vistas de un proyecto y escoger la opción de nueva vista, a continuación aparecerá la siguiente ventana:
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image45.png" style="601.70px; height: 590.67px;" align="middle">
+
+En el campo de entrada Nombre completamos el nombre para nuestra vista, por ejemplo “Vista1”, además, en el panel izquierdo con el título “Resultados Disponibles” escogemos los archivos de resultados que deseamos estén asociados a esta vista. Solo podrán crearse vistas con archivos resultados que involucren la misma cantidad de objetivos.
+Quedando por ejemplo:
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image33.png" style="601.70px; height: 590.67px;" align="middle">
+
+Haciendo clic en el botón Next, y pasamos a la siguiente vista.
+Para los archivos resultados seleccionados escogemos las iteraciones que deseamos analizar, escogiendo todas o algunas particularmente.
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image8.png" style="width: 601.70px; height: 590.67px;" align="middle">
+
+Una vez finalizada la selección, hacemos clic en el botón Finish, creando la vista y quedando el árbol de proyectos de la siguiente manera:
+
+## Trabajando con una Vista
+
+Comenzamos seleccionando la vista con la que queremos trabajar haciendo doble clic sobre la misma, a continuación debería de aparecer la siguiente pestaña en el área de trabajo:
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image13.png" style="width: 601.70px; height: 425.33px;" align="middle">
+
+Una vista se constituye de las siguientes partes:
+ * El panel central albergará las gráficas que se irán desplegando en base a las configuraciones especificadas.
+ * La barra de herramientas contiene las opciones de configuración e interacción para las gráficas, además de la selección del tipo de gráfica a ser visualizado.
+ * El panel derecho contiene dos listas, la superior, contiene los datos de todas las iteraciones seleccionadas al momento de creación de la vista, un panel medio el cual contiene las opciones de manipulación de datos, creación de clusters, y opciones de visualización; la lista inferior contiene los datos de los clusters generados a partir de los datos seleccionados.
+A continuación iremos viendo con mayor detalle cada una de las opciones.
+## Configuración de una gráfica
+
+En la barra de herramientas, al hacer clic en el icono de engranaje, aparecerá la siguiente ventana:
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image7.png" style="width: 564.50px; height: 512.00px;" align="middle">
+
+En la primera pestaña contenemos las configuraciones para una Figura, las cuales involucra opciones de tamaño y espaciado de una Figura, la misma se encuentra inicializada con valores por defecto.
+
+<img src="https://github.com/tavadb/tavadoc/blob/master/img/image21.png" style="width: 600.00px; height: 585.00px;" align="middle">
+
+En la siguiente pestaña contenemos opciones para la configuraciones de Ejes, tales como los Bordes, la leyenda, grilla, etc...
